@@ -1,0 +1,299 @@
+/**
+ * Smart Sales Reports Admin Styles
+ *
+ * Styles for the admin reports interface.
+ *
+ * @package WooSmart_Reports
+ * @since 1.0.0
+ */
+
+/* Main Wrapper */
+.smart-sales-reports-wrap {
+	margin: 20px 20px 0 0;
+}
+
+.smart-sales-reports-content {
+	margin-top: 20px;
+}
+
+/* Navigation Tabs */
+.smart-sales-reports-wrap .nav-tab-wrapper {
+	border-bottom: 2px solid #2271b1;
+	margin-bottom: 20px;
+	padding: 0;
+	background: #fff;
+	border-radius: 4px 4px 0 0;
+}
+
+.smart-sales-reports-wrap .nav-tab {
+	display: inline-block;
+	padding: 12px 20px;
+	margin: 0 5px 0 0;
+	background: #f6f7f7;
+	border: 1px solid #ccd0d4;
+	border-bottom: none;
+	border-radius: 4px 4px 0 0;
+	color: #50575e;
+	text-decoration: none;
+	font-weight: 500;
+	font-size: 14px;
+	transition: all 0.2s ease;
+	position: relative;
+	top: 1px;
+}
+
+.smart-sales-reports-wrap .nav-tab:hover {
+	background: #fff;
+	color: #2271b1;
+	border-color: #2271b1;
+}
+
+.smart-sales-reports-wrap .nav-tab-active {
+	background: #fff;
+	color: #2271b1;
+	border-color: #2271b1;
+	border-bottom-color: #fff;
+	font-weight: 600;
+	box-shadow: 0 -2px 0 #2271b1 inset;
+}
+
+.smart-sales-reports-wrap .nav-tab-active:hover {
+	background: #fff;
+	color: #2271b1;
+}
+
+/* Filters Panel */
+.smart-sales-reports-filters {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	padding: 20px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.filter-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	align-items: flex-end;
+}
+
+.filter-group {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.filter-group label {
+	font-weight: 600;
+	font-size: 13px;
+	color: #23282d;
+}
+
+.filter-group select,
+.filter-group input[type="date"] {
+	min-width: 180px;
+	padding: 6px 10px;
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+	font-size: 14px;
+}
+
+.filter-group .button {
+	margin-right: 10px;
+}
+
+.custom-date-range {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+/* Metrics Summary Cards */
+.smart-sales-reports-metrics {
+	margin-bottom: 30px;
+}
+
+.smart-sales-metrics-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 20px;
+	margin-bottom: 20px;
+}
+
+.metric-card {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	padding: 20px;
+	text-align: center;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.metric-card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.metric-card h3 {
+	margin: 0 0 10px 0;
+	font-size: 28px;
+	font-weight: 700;
+	color: #2271b1;
+}
+
+.metric-card p {
+	margin: 0;
+	font-size: 13px;
+	color: #646970;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+/* Chart Container */
+.smart-sales-reports-chart-container {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	padding: 20px;
+	margin-bottom: 30px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	position: relative;
+	height: 400px;
+}
+
+.smart-sales-reports-chart-container canvas {
+	max-height: 100%;
+}
+
+/* Table Container */
+.smart-sales-reports-table-container {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	padding: 0;
+	margin-bottom: 30px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	overflow-x: auto;
+}
+
+.smart-sales-reports-table-container table {
+	margin: 0;
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.smart-sales-reports-table-container th {
+	background: #f6f7f7;
+	font-weight: 600;
+	padding: 12px;
+	text-align: left;
+	border-bottom: 2px solid #dcdcde;
+	color: #23282d;
+}
+
+.smart-sales-reports-table-container td {
+	padding: 12px;
+	border-bottom: 1px solid #dcdcde;
+	color: #50575e;
+}
+
+.smart-sales-reports-table-container tr:hover {
+	background: #f6f7f7;
+}
+
+/* Loading and Error States */
+.loading-message,
+.error-message {
+	padding: 40px 20px;
+	text-align: center;
+	font-size: 14px;
+	color: #646970;
+}
+
+.error-message {
+	color: #d63638;
+	background: #fcf0f1;
+	border: 1px solid #f0b7ba;
+	border-radius: 4px;
+	margin: 20px;
+}
+
+.loading-message {
+	color: #646970;
+}
+
+/* Settings Page */
+.smart-sales-reports-wrap .form-table th {
+	width: 200px;
+	padding: 20px 10px 20px 0;
+}
+
+.smart-sales-reports-wrap .form-table td {
+	padding: 15px 10px;
+}
+
+.smart-sales-reports-wrap .form-table input[type="checkbox"] {
+	margin-right: 8px;
+}
+
+.smart-sales-reports-wrap .form-table select {
+	min-width: 200px;
+	padding: 4px 8px;
+}
+
+.smart-sales-reports-wrap .form-table input[type="number"] {
+	width: 100px;
+	padding: 4px 8px;
+}
+
+.smart-sales-reports-wrap .description {
+	font-style: italic;
+	color: #646970;
+	margin-top: 5px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 782px) {
+	.filter-row {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.filter-group {
+		width: 100%;
+	}
+
+	.filter-group select,
+	.filter-group input[type="date"] {
+		width: 100%;
+	}
+
+	.smart-sales-metrics-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.smart-sales-reports-chart-container {
+		height: 300px;
+	}
+
+	.smart-sales-reports-table-container {
+		overflow-x: scroll;
+	}
+}
+
+/* Print Styles */
+@media print {
+	.smart-sales-reports-filters,
+	.nav-tab-wrapper,
+	.button {
+		display: none;
+	}
+
+	.smart-sales-reports-chart-container {
+		page-break-inside: avoid;
+	}
+}
+
