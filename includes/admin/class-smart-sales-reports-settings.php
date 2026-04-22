@@ -151,9 +151,7 @@ class Smart_Sales_Reports_Settings {
 	 */
 	public function save_settings() {
 		// Extract and verify nonce.
-		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized,WordPress.Security.ValidatedSanitizedInput.MissingUnslash
-		// Nonce verification doesn't require sanitization, only unslashing.
-		$nonce = isset( $_POST['smart_sales_reports_settings_nonce'] ) ? wp_unslash( $_POST['smart_sales_reports_settings_nonce'] ) : '';
+		$nonce = isset( $_POST['smart_sales_reports_settings_nonce'] ) ? sanitize_text_field( wp_unslash( $_POST['smart_sales_reports_settings_nonce'] ) ) : '';
 		if ( empty( $nonce ) || ! wp_verify_nonce( $nonce, 'smart_sales_reports_save_settings' ) ) {
 			wp_die( esc_html__( 'Security check failed.', 'smart-sales-reports-for-woocommerce' ) );
 		}
